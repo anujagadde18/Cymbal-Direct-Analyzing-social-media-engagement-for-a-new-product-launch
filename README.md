@@ -1,122 +1,51 @@
-🏀 Cymbal Direct – Retail Intelligence with Gemini on Vertex AI
-📘 Overview
+# 🏀 Cymbal Direct – Retail Intelligence with Gemini on Vertex AI
 
-Cymbal Direct is a retail analytics project that demonstrates how to use Google Cloud’s Gemini models to power data-driven insights in the ecommerce and sneaker retail space.
+## 📘 Overview
+**Cymbal Direct** is an applied AI project that explores how **Google Cloud Vertex AI** and **Gemini models** can be used to bring data-driven intelligence to the retail and sneaker ecommerce market.
 
-This project showcases how generative AI can be integrated into an analytics workflow to:
+This project integrates **Generative AI**, **code execution**, and **Google Search grounding** to:
+- ⚙️ Dynamically execute and test Python code  
+- 🌍 Ground AI responses with real-world product data  
+- 📊 Extract and structure insights (like competitor pricing & availability) in JSON format  
 
-Execute and test Python code dynamically.
+All workflows were developed inside **Vertex AI Workbench**, combining AI automation with practical data analytics.
 
-Ground AI responses with real-world data using Google Search.
+---
 
-Extract and structure product insights such as competitor pricing and product availability in JSON format.
+## 🎯 Objectives
+This project was built to:
+1. Automate Python-based analytics with **Gemini’s code execution**  
+2. Use **Google Search grounding** for accurate retail product insights  
+3. Output structured **JSON-formatted results** for easy downstream integration  
 
-All development and experimentation were performed in Vertex AI Workbench, combining data analysis and AI-driven automation in a single environment.
+---
 
-🎯 Project Goals
+## 🧠 Use Case: Sneaker Market Intelligence
+The focus is on **basketball sneaker pricing analysis** — helping Cymbal Direct understand competitor strategies and market positioning.
 
-The main objectives of this project were to:
+Gemini’s reasoning and grounding capabilities are used to:
+- Retrieve competitor pricing for popular models (e.g., *Nike Air Jordan XXXVI*)  
+- Compare availability and stock levels  
+- Present findings in a clean, structured format  
 
-Leverage Gemini’s code execution to automate analytics scripts inside notebooks.
+---
 
-Implement factual grounding with Google Search for retail product data.
+## 🧩 Tech Stack
+| Tool | Purpose |
+|------|----------|
+| 🧱 **Vertex AI Workbench** | Development and code execution |
+| 🤖 **Gemini Model** | Code generation, grounding, and structured responses |
+| 🐍 **Python** | Data processing and notebook automation |
+| 🔎 **Google Search Grounding** | Factual product lookup |
+| 🧾 **JSON Schema** | Structured output validation |
 
-Extract structured insights from AI responses using a defined JSON schema.
+---
 
-Demonstrate how AI + data workflows can enhance competitive retail strategies.
+## ⚙️ Architecture
 
-🧠 Use Case: Sneaker Market Intelligence
-
-Cymbal Direct focuses on the basketball sneaker segment — analyzing how competitor pricing and availability fluctuate across online stores.
-Gemini is used to:
-
-Identify market trends for high-demand products (e.g., Nike Air Jordan series).
-
-Collect structured competitor pricing and product data.
-
-Enhance ecommerce decision-making with accurate, grounded insights.
-
-⚙️ Tech Stack
-
-Google Cloud Vertex AI Workbench (JupyterLab)
-
-Gemini Model (Generative AI) for:
-
-Code execution
-
-Text generation
-
-Grounded responses
-
-Python for data processing and visualization
-
-Google Search Grounding API
-
-JSON Schema for structured response validation
-
-🧩 Key Components
-Module	Description
-Code Execution	Gemini generates and runs Python code directly in the notebook
-Grounding with Search	Integrates real-time product insights from Google Search
-Structured Output	Extracts competitor pricing and formats results into JSON
-Prompt Engineering	Refines model interactions for domain-specific accuracy
-🪄 Workflow Overview
+```mermaid
 flowchart TD
 A[Prompt Input] --> B[Gemini Model]
 B --> C[Code Execution / Grounding]
-C --> D[Extracted JSON Response]
-D --> E[Insights Visualization]
-
-🧪 Example Output
-{
-  "product_name": "Nike Air Jordan XXXVI",
-  "competitor": "Foot Locker",
-  "price_usd": 189.99,
-  "availability": "In Stock",
-  "last_checked": "2025-11-10"
-}
-
-🚀 Setup Instructions
-1. Environment Setup
-
-Launch Vertex AI Workbench
-
-Open the notebook: gsp524-challenge.ipynb
-
-Select the Python 3 kernel
-
-2. Install Dependencies
-pip install google-cloud-aiplatform
-pip install google-generativeai
-
-3. Run Notebook
-
-Follow the steps in the notebook:
-
-Import and initialize the Gen AI SDK
-
-Define Gemini tools for code execution
-
-Implement grounding with Google Search
-
-Extract structured data in JSON schema
-
-📊 Insights & Learnings
-
-Generative AI can automate repetitive data analysis tasks.
-
-Grounding ensures that AI outputs are factual and domain-relevant.
-
-Structured JSON schemas make AI responses easier to integrate into analytics dashboards.
-
-Combining Vertex AI and Gemini enables production-ready generative workflows in the cloud.
-
-🔮 Future Enhancements
-
-Integrate pricing data into BigQuery for trend analytics.
-
-Build a Looker Studio dashboard to visualize market changes.
-
-Expand grounding to include customer sentiment and social media trends.
-
-Use Gemini multimodal capabilities for product image analysis.
+C --> D[Structured JSON Response]
+D --> E[Data Insights / Dashboard]
